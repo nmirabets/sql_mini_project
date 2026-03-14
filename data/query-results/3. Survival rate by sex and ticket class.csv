@@ -1,0 +1,7 @@
+sex,class_name,total_passengers,survivors,survival_rate_pct
+female,"1st Class",94,91,96.8
+female,"2nd Class",76,70,92.1
+female,"3rd Class",144,72,50.0
+male,"1st Class",122,45,36.9
+male,"2nd Class",108,17,15.7
+male,"3rd Class",347,47,13.5

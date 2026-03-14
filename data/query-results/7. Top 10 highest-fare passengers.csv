@@ -1,0 +1,11 @@
+passenger_id,name,class_name,port_name,fare,survived
+738,"Lesurer, Mr. Gustave J","1st Class",Cherbourg,512.329,Yes
+680,"Cardeza, Mr. Thomas Drake Martinez","1st Class",Cherbourg,512.329,Yes
+259,"Ward, Miss. Anna","1st Class",Cherbourg,512.329,Yes
+439,"Fortune, Mr. Mark","1st Class",Southampton,263,No
+89,"Fortune, Miss. Mabel Helen","1st Class",Southampton,263,Yes
+28,"Fortune, Mr. Charles Alexander","1st Class",Southampton,263,No
+342,"Fortune, Miss. Alice Elizabeth","1st Class",Southampton,263,Yes
+743,"Ryerson, Miss. Susan Parker "Suzette"""","1st Class",Cherbourg,262.375,Yes
+312,"Ryerson, Miss. Emily Borie","1st Class",Cherbourg,262.375,Yes
+300,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)","1st Class",Cherbourg,247.521,Yes
