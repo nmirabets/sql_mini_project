@@ -18,14 +18,7 @@ A complete data pipeline that takes raw Titanic passenger data, normalizes it in
 
 The raw dataset is normalized into 3 tables following Option A (split one dataset):
 
-```
-ticket_class (class_id PK, class_name)
-       │
-       └──< passengers (passenger_id PK, name, sex, age, sib_sp, parch,
-port (port_id PK, port_name)          ticket, fare, cabin, survived,
-       │                               class_id FK, port_id FK)
-       └──<
-```
+![Database Schema](schema-image.png)
 
 ## Project Structure
 
